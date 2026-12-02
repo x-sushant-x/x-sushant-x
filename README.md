@@ -20,11 +20,11 @@ I'm a Backend Engineer. Here you will find things that I've built because I foun
 
 #### My Recent Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+ - [How to Scrape Google Search Results &lpar;Without Building a Scraper&rpar;](https://sushantdhiman.dev/blog/how-to-scrap-search-engine-result-easily/)
  - [Designing Data Intensive Applications in a Nutshell](https://sushantdhiman.dev/blog/designing-data-intensive-applications-in-a-nutshell/)
  - [Database Indexing Isn&#39;t Magic. Understand It From Scratch](https://sushantdhiman.dev/blog/database-index-from-scratch/)
  - [How Data Is Replicated In Distributed Systems | Raft From Scratch - Part 2](https://sushantdhiman.dev/blog/raft-2/)
- - [How Database Actually Store Data on Disk](https://sushantdhiman.dev/blog/how-database-actually-store-data-on-disk/)
- - [How Data Is Replicated In Distributed Systems | Raft From Scratch - Part 1](https://sushantdhiman.dev/blog/raft/)<!-- BLOG-POST-LIST:END -->
+ - [How Database Actually Store Data on Disk](https://sushantdhiman.dev/blog/how-database-actually-store-data-on-disk/)<!-- BLOG-POST-LIST:END -->
 
 <br>
 
