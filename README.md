@@ -26,11 +26,11 @@ So I build whatever I find interesting. I also write [blog](https://sushantdhima
 
 #### My Recent Blog Posts:
 <!-- BLOG-POST-LIST:START -->
+ - [How Redis Store Data, Do Networking &amp; Process Commands - Redis Decode 3](https://sushantdhiman.dev/blog/redis-decode-3/)
  - [How Redis Stays Fast with a Single-Threaded Event Loop - Redis Decode 2](https://sushantdhiman.dev/blog/redis-decode-2/)
- - [Let&#39;s Understand Redis Source Code From Scratch- Redis Decode Part 1](https://sushantdhiman.dev/blog/redis-decode-1/)
+ - [Let&#39;s Understand Redis Source Code From Scratch- Redis Decode 1](https://sushantdhiman.dev/blog/redis-decode-1/)
  - [How to Scrape Google Search Results &lpar;Without Building a Scraper&rpar;](https://sushantdhiman.dev/blog/how-to-scrap-search-engine-result-easily/)
- - [Designing Data Intensive Applications in a Nutshell](https://sushantdhiman.dev/blog/designing-data-intensive-applications-in-a-nutshell/)
- - [Database Indexing Isn&#39;t Magic. Understand It From Scratch](https://sushantdhiman.dev/blog/database-index-from-scratch/)<!-- BLOG-POST-LIST:END -->
+ - [Designing Data Intensive Applications in a Nutshell](https://sushantdhiman.dev/blog/designing-data-intensive-applications-in-a-nutshell/)<!-- BLOG-POST-LIST:END -->
 
 <br>
 
