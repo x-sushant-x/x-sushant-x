@@ -2,14 +2,14 @@ I'm a Software Engineer (mostly backend). Here you'll find things I've built out
 
 > "What I cannot create, I do not understand."
 
-So I build whatever I find interesting. I also write [blog](https://sushantdhiman.dev) every weekend.
+So I build whatever I find interesting. Currently I'm working on [Synack](https://github.com/x-sushant-x/synack). I also write [blog](https://sushantdhiman.dev) every weekend.
 
 
 #### Some Projects I've Made
 | Project | Description |
 |----------|-------------|
 | [Mini Kafka](https://github.com/x-sushant-x/miniKafka) | A distributed event streaming platform inspired by Kafka from scratch to understand how it works internally. |
-| [Synack](https://github.com/x-sushant-x/synack) | Building a reverse proxy from scratch to learn networking in depth. **WORK IN PROGRESS**|
+| [Synack](https://github.com/x-sushant-x/synack) | Building a reverse proxy from scratch to learn networking in depth.|
 | [Network LB](https://github.com/x-sushant-x/Network-Load-Balancer) | Layer 4 TCP load balancer written in pure C using non-blocking sockets and kernel event polling. |
 | [Raft](https://github.com/x-sushant-x/raft) | A Raft based leader election system for consensus on Distributed Systems |
 | [WAL](https://github.com/x-sushant-x/WAL) | A Write-Ahead Log (WAL) system implemented from scratch. |
