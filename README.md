@@ -10,13 +10,13 @@ So I build whatever I find interesting. Currently I'm working on [Synack](https:
 |----------|-------------|
 | [Mini Kafka](https://github.com/x-sushant-x/miniKafka) | A distributed event streaming platform inspired by Kafka from scratch to understand how it works internally. |
 | [Synack](https://github.com/x-sushant-x/synack) | Building a reverse proxy from scratch to learn networking in depth.|
-| [Network LB](https://github.com/x-sushant-x/Network-Load-Balancer) | Layer 4 TCP load balancer written in pure C using non-blocking sockets and kernel event polling. |
+| [NLB](https://github.com/x-sushant-x/Network-Load-Balancer) | Layer 4 TCP load balancer written in pure C using non-blocking sockets and kernel event polling. |
 | [Raft](https://github.com/x-sushant-x/raft) | A Raft based leader election system for consensus on Distributed Systems |
 | [WAL](https://github.com/x-sushant-x/WAL) | A Write-Ahead Log (WAL) system implemented from scratch. |
 | [Rate Shield](https://github.com/x-sushant-x/Rate-Shield) | A configurable rate limiter capable of applying independent rate-limiting rules to individual APIs. |
 | [Parser](https://github.com/x-sushant-x/JSON-Parser) | A JSON parser written in Go as a learning exercise. |
 | [Expresso](https://github.com/Zomato/espresso) | Contributed to Zomato's Espresso, a high-performance PDF generation and digital signing solution. |
-| [Low Level](https://github.com/x-sushant-x/Low-Level) | Collection of low-level programming experiments and learning projects, including x86 Assembly and Nand2Tetris. |
+| [Low Level](https://github.com/x-sushant-x/Low-Level) | Collection of low-level programming experiments and learning projects, including x86 Assembly. |
 | [Tael](https://github.com/x-sushant-x/Tael) | An alternative to the `tail` command is being built in C. |
 | [Crawl](https://github.com/x-sushant-x/IntelliCrawl) | A very simple web crawler. |
 | [C Hash](https://github.com/x-sushant-x/Consistent-Hashing) | An implementation of Consistent Hashing. |
