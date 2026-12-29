@@ -14,7 +14,7 @@ So I build whatever I find interesting. Currently I'm working on [Synack](https:
 | [Raft](https://github.com/x-sushant-x/raft) | A Raft based leader election system for consensus on Distributed Systems |
 | [WAL](https://github.com/x-sushant-x/WAL) | A Write-Ahead Log (WAL) system implemented from scratch. |
 | [Rate Shield](https://github.com/x-sushant-x/Rate-Shield) | A configurable rate limiter capable of applying independent rate-limiting rules to individual APIs. |
-| [JSON Parser](https://github.com/x-sushant-x/JSON-Parser) | A JSON parser written in Go as a learning exercise. |
+| [Parser](https://github.com/x-sushant-x/JSON-Parser) | A JSON parser written in Go as a learning exercise. |
 | [Expresso](https://github.com/Zomato/espresso) | Contributed to Zomato's Espresso, a high-performance PDF generation and digital signing solution. |
 | [Low Level](https://github.com/x-sushant-x/Low-Level) | Collection of low-level programming experiments and learning projects, including x86 Assembly and Nand2Tetris. |
 | [Tael](https://github.com/x-sushant-x/Tael) | An alternative to the `tail` command is being built in C. |
